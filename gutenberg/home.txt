@@ -1,0 +1,258 @@
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"80px","right":"32px","bottom":"80px","left":"32px"}},"color":{"text":"#FFFFFF","gradient":"linear-gradient(160deg,#10231C 0%,#1E4D3B 100%)"}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull has-text-color has-background" style="color:#FFFFFF;background:linear-gradient(160deg,#10231C 0%,#1E4D3B 100%);padding-top:80px;padding-right:32px;padding-bottom:80px;padding-left:32px"><!-- wp:paragraph -->
+<p><strong>NORTHFIELD AUTOMATION</strong></p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":1,"fontSize":"xx-large"} -->
+<h1 class="wp-block-heading has-xx-large-font-size">Make every machine easier to understand</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>We design, connect and support control systems, so your team can see what is happening and act with confidence.</p>
+<!-- /wp:paragraph -->
+<!-- wp:buttons {"className":"dx-btn"} -->
+<div class="wp-block-buttons dx-btn"><!-- wp:button {"style":{"border":{"radius":"6px"},"color":{"text":"#10231C","background":"#D8F26E"}}} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background wp-element-button" href="/services/" style="border-radius:6px;color:#10231C;background-color:#D8F26E">Explore services</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+<!-- wp:image {"className":"art1"} -->
+<figure class="wp-block-image art1"><img alt=""/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"80px","right":"32px","bottom":"80px","left":"32px"}},"color":{"text":"#10231C","background":"#F6F1E7"}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull has-text-color has-background" style="color:#10231C;background-color:#F6F1E7;padding-top:80px;padding-right:32px;padding-bottom:80px;padding-left:32px"><!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column {"width":"45%"} -->
+<div class="wp-block-column" style="flex-basis:45%"><!-- wp:heading {"fontSize":"xx-large"} -->
+<h2 class="wp-block-heading has-xx-large-font-size">Clarity on the factory floor</h2>
+<!-- /wp:heading --></div>
+<!-- /wp:column -->
+<!-- wp:column {"width":"55%"} -->
+<div class="wp-block-column" style="flex-basis:55%"><!-- wp:paragraph -->
+<p>Information often sits in control panels, notebooks and people’s memory. We bring it into one view that operators, technicians and managers can share.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>The aim is simple: fewer guesses, faster conversations and records you can return to.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"80px","right":"32px","bottom":"80px","left":"32px"}},"color":{"text":"#10231C","background":"#FFFFFF"}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull has-text-color has-background" style="color:#10231C;background-color:#FFFFFF;padding-top:80px;padding-right:32px;padding-bottom:80px;padding-left:32px"><!-- wp:heading {"fontSize":"xx-large"} -->
+<h2 class="wp-block-heading has-xx-large-font-size">Three ways we help</h2>
+<!-- /wp:heading -->
+<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:group {"style":{"border":{"radius":"20px"},"color":{"text":"#10231C","background":"#F6F1E7"},"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background" style="border-radius:20px;color:#10231C;background-color:#F6F1E7;padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:image {"className":"art2"} -->
+<figure class="wp-block-image art2"><img alt=""/></figure>
+<!-- /wp:image -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Control</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Panels and controller programs built around your process.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:group {"style":{"border":{"radius":"20px"},"color":{"text":"#10231C","background":"#F6F1E7"},"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background" style="border-radius:20px;color:#10231C;background-color:#F6F1E7;padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:image {"className":"art3"} -->
+<figure class="wp-block-image art3"><img alt=""/></figure>
+<!-- /wp:image -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Monitoring</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Live equipment status in plain language.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:group {"style":{"border":{"radius":"20px"},"color":{"text":"#10231C","background":"#F6F1E7"},"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background" style="border-radius:20px;color:#10231C;background-color:#F6F1E7;padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:image {"className":"art4"} -->
+<figure class="wp-block-image art4"><img alt=""/></figure>
+<!-- /wp:image -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Support</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Organised maintenance checks and fault records.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"80px","right":"32px","bottom":"80px","left":"32px"}},"color":{"text":"#10231C","background":"#F6F1E7"}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull has-text-color has-background" style="color:#10231C;background-color:#F6F1E7;padding-top:80px;padding-right:32px;padding-bottom:80px;padding-left:32px"><!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"className":"art5"} -->
+<figure class="wp-block-image art5"><img alt=""/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading -->
+<h2 class="wp-block-heading">Screens made for operators</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Large status indicators, clear alarm messages and only the controls needed for the task.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading -->
+<h2 class="wp-block-heading">Records that help maintenance</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Faults and checks are kept together, so the next technician can see what happened before.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"className":"art6"} -->
+<figure class="wp-block-image art6"><img alt=""/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"80px","right":"32px","bottom":"80px","left":"32px"}},"color":{"text":"#FFFFFF","background":"#10231C"}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull has-text-color has-background" style="color:#FFFFFF;background-color:#10231C;padding-top:80px;padding-right:32px;padding-bottom:80px;padding-left:32px"><!-- wp:heading {"fontSize":"xx-large"} -->
+<h2 class="wp-block-heading has-xx-large-font-size">From first visit to handover</h2>
+<!-- /wp:heading -->
+<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:group {"style":{"border":{"radius":"20px"},"color":{"text":"#FFFFFF","background":"#1E4D3B"},"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background" style="border-radius:20px;color:#FFFFFF;background-color:#1E4D3B;padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">01 Listen</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>We walk the floor with your team.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:group {"style":{"border":{"radius":"20px"},"color":{"text":"#FFFFFF","background":"#1E4D3B"},"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background" style="border-radius:20px;color:#FFFFFF;background-color:#1E4D3B;padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">02 Plan</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>We agree signals, screens and responsibilities.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:group {"style":{"border":{"radius":"20px"},"color":{"text":"#FFFFFF","background":"#1E4D3B"},"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background" style="border-radius:20px;color:#FFFFFF;background-color:#1E4D3B;padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">03 Build</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>We install around your production plan.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:group {"style":{"border":{"radius":"20px"},"color":{"text":"#FFFFFF","background":"#1E4D3B"},"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background" style="border-radius:20px;color:#FFFFFF;background-color:#1E4D3B;padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">04 Hand over</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>We document and explain the system.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"80px","right":"32px","bottom":"80px","left":"32px"}},"color":{"text":"#10231C","background":"#F6F1E7"}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull has-text-color has-background" style="color:#10231C;background-color:#F6F1E7;padding-top:80px;padding-right:32px;padding-bottom:80px;padding-left:32px"><!-- wp:heading {"fontSize":"xx-large"} -->
+<h2 class="wp-block-heading has-xx-large-font-size">Where it fits</h2>
+<!-- /wp:heading -->
+<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:group {"style":{"border":{"radius":"20px"},"color":{"text":"#10231C","background":"#FFFFFF"},"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background" style="border-radius:20px;color:#10231C;background-color:#FFFFFF;padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Packaging lines</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>See stoppages and changeovers clearly.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:group {"style":{"border":{"radius":"20px"},"color":{"text":"#10231C","background":"#FFFFFF"},"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background" style="border-radius:20px;color:#10231C;background-color:#FFFFFF;padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Utilities</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Keep watch on pumps, air and water systems.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:group {"style":{"border":{"radius":"20px"},"color":{"text":"#10231C","background":"#FFFFFF"},"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background" style="border-radius:20px;color:#10231C;background-color:#FFFFFF;padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Process equipment</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Follow temperatures, levels and sequences.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:group {"style":{"border":{"radius":"20px"},"color":{"text":"#10231C","background":"#FFFFFF"},"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background" style="border-radius:20px;color:#10231C;background-color:#FFFFFF;padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Single machines</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Start small and expand when ready.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"80px","right":"32px","bottom":"80px","left":"32px"}},"color":{"text":"#10231C","background":"#FF6B4A"}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull has-text-color has-background" style="color:#10231C;background-color:#FF6B4A;padding-top:80px;padding-right:32px;padding-bottom:80px;padding-left:32px"><!-- wp:heading {"fontSize":"xx-large"} -->
+<h2 class="wp-block-heading has-xx-large-font-size">Good automation should make work calmer, not more complicated.</h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"80px","right":"32px","bottom":"80px","left":"32px"}},"color":{"text":"#10231C","background":"#FFFFFF"}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull has-text-color has-background" style="color:#10231C;background-color:#FFFFFF;padding-top:80px;padding-right:32px;padding-bottom:80px;padding-left:32px"><!-- wp:heading {"fontSize":"xx-large"} -->
+<h2 class="wp-block-heading has-xx-large-font-size">Questions before you start</h2>
+<!-- /wp:heading -->
+<!-- wp:group {"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:details -->
+<details class="wp-block-details"><summary>Can we begin with one machine?</summary><!-- wp:paragraph -->
+<p>Yes. It is a practical first stage.</p>
+<!-- /wp:paragraph --></details>
+<!-- /wp:details -->
+<!-- wp:details -->
+<details class="wp-block-details"><summary>Will operators need programming skills?</summary><!-- wp:paragraph -->
+<p>No. Daily screens are designed for operators.</p>
+<!-- /wp:paragraph --></details>
+<!-- /wp:details -->
+<!-- wp:details -->
+<details class="wp-block-details"><summary>What should we prepare?</summary><!-- wp:paragraph -->
+<p>A list of equipment and the problems you want to see more clearly.</p>
+<!-- /wp:paragraph --></details>
+<!-- /wp:details --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"80px","right":"32px","bottom":"80px","left":"32px"}},"color":{"text":"#10231C","background":"#D8F26E"}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull has-text-color has-background" style="color:#10231C;background-color:#D8F26E;padding-top:80px;padding-right:32px;padding-bottom:80px;padding-left:32px"><!-- wp:heading {"fontSize":"xx-large"} -->
+<h2 class="wp-block-heading has-xx-large-font-size">Start with one problem</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>See how a project moves from a site review to everyday use.</p>
+<!-- /wp:paragraph -->
+<!-- wp:buttons {"className":"dx-btn"} -->
+<div class="wp-block-buttons dx-btn"><!-- wp:button {"style":{"border":{"radius":"6px"},"color":{"text":"#FFFFFF","background":"#10231C"}}} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background wp-element-button" href="/services/" style="border-radius:6px;color:#FFFFFF;background-color:#10231C">See our services</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:group -->

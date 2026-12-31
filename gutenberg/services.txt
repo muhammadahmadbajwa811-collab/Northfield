@@ -1,0 +1,271 @@
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"80px","right":"32px","bottom":"80px","left":"32px"}},"color":{"text":"#10231C","background":"#F6F1E7"}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull has-text-color has-background" style="color:#10231C;background-color:#F6F1E7;padding-top:80px;padding-right:32px;padding-bottom:80px;padding-left:32px"><!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column {"width":"50%"} -->
+<div class="wp-block-column" style="flex-basis:50%"><!-- wp:paragraph -->
+<p><strong>SERVICES</strong></p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":1,"fontSize":"xx-large"} -->
+<h1 class="wp-block-heading has-xx-large-font-size">Engineering that follows your process</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Choose the help you need today and keep a clear path for what comes next.</p>
+<!-- /wp:paragraph -->
+<!-- wp:buttons {"className":"dx-btn"} -->
+<div class="wp-block-buttons dx-btn"><!-- wp:button {"style":{"border":{"radius":"6px"},"color":{"text":"#10231C","background":"#FF6B4A"}}} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background wp-element-button" href="/home/" style="border-radius:6px;color:#10231C;background-color:#FF6B4A">Back to home</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:column -->
+<!-- wp:column {"width":"50%"} -->
+<div class="wp-block-column" style="flex-basis:50%"><!-- wp:image {"className":"art7"} -->
+<figure class="wp-block-image art7"><img alt=""/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"80px","right":"32px","bottom":"80px","left":"32px"}},"color":{"text":"#10231C","background":"#FFFFFF"}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull has-text-color has-background" style="color:#10231C;background-color:#FFFFFF;padding-top:80px;padding-right:32px;padding-bottom:80px;padding-left:32px"><!-- wp:heading {"fontSize":"xx-large"} -->
+<h2 class="wp-block-heading has-xx-large-font-size">Control system design</h2>
+<!-- /wp:heading -->
+<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"className":"art8"} -->
+<figure class="wp-block-image art8"><img alt=""/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading -->
+<h2 class="wp-block-heading">Panels and programming</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>We plan inputs, outputs and operating sequences with your team, then document them so the system can be maintained.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:group {"style":{"border":{"radius":"20px"},"color":{"text":"#10231C","background":"#F6F1E7"},"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background" style="border-radius:20px;color:#10231C;background-color:#F6F1E7;padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Included</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Signal list, panel layout, control sequence and test notes.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:group {"style":{"border":{"radius":"20px"},"color":{"text":"#10231C","background":"#F6F1E7"},"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background" style="border-radius:20px;color:#10231C;background-color:#F6F1E7;padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Helpful when</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Manual steps vary between shifts or old wiring is hard to follow.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"80px","right":"32px","bottom":"80px","left":"32px"}},"color":{"text":"#FFFFFF","background":"#10231C"}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull has-text-color has-background" style="color:#FFFFFF;background-color:#10231C;padding-top:80px;padding-right:32px;padding-bottom:80px;padding-left:32px"><!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading -->
+<h2 class="wp-block-heading">Machine monitoring</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Status, alarms and process values are gathered into screens that answer everyday questions.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"className":"art2"} -->
+<figure class="wp-block-image art2"><img alt=""/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"className":"art3"} -->
+<figure class="wp-block-image art3"><img alt=""/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading -->
+<h2 class="wp-block-heading">Maintenance support</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Checklists and fault histories give technicians a shared starting point.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"80px","right":"32px","bottom":"80px","left":"32px"}},"color":{"text":"#10231C","background":"#F6F1E7"}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull has-text-color has-background" style="color:#10231C;background-color:#F6F1E7;padding-top:80px;padding-right:32px;padding-bottom:80px;padding-left:32px"><!-- wp:heading {"fontSize":"xx-large"} -->
+<h2 class="wp-block-heading has-xx-large-font-size">A project, stage by stage</h2>
+<!-- /wp:heading -->
+<!-- wp:group {"style":{"border":{"radius":"20px"},"color":{"background":"#FFFFFF"},"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-background" style="border-radius:20px;background-color:#FFFFFF;padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column {"width":"20%"} -->
+<div class="wp-block-column" style="flex-basis:20%"><!-- wp:heading {"level":3,"fontSize":"xx-large"} -->
+<h3 class="wp-block-heading has-xx-large-font-size">01</h3>
+<!-- /wp:heading --></div>
+<!-- /wp:column -->
+<!-- wp:column {"width":"80%"} -->
+<div class="wp-block-column" style="flex-basis:80%"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Site review</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>We record equipment, operator concerns and constraints.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+<!-- wp:group {"style":{"border":{"radius":"20px"},"color":{"background":"#FFFFFF"},"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-background" style="border-radius:20px;background-color:#FFFFFF;padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column {"width":"20%"} -->
+<div class="wp-block-column" style="flex-basis:20%"><!-- wp:heading {"level":3,"fontSize":"xx-large"} -->
+<h3 class="wp-block-heading has-xx-large-font-size">02</h3>
+<!-- /wp:heading --></div>
+<!-- /wp:column -->
+<!-- wp:column {"width":"80%"} -->
+<div class="wp-block-column" style="flex-basis:80%"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Design</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>You review the layout and screens before building begins.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+<!-- wp:group {"style":{"border":{"radius":"20px"},"color":{"background":"#FFFFFF"},"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-background" style="border-radius:20px;background-color:#FFFFFF;padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column {"width":"20%"} -->
+<div class="wp-block-column" style="flex-basis:20%"><!-- wp:heading {"level":3,"fontSize":"xx-large"} -->
+<h3 class="wp-block-heading has-xx-large-font-size">03</h3>
+<!-- /wp:heading --></div>
+<!-- /wp:column -->
+<!-- wp:column {"width":"80%"} -->
+<div class="wp-block-column" style="flex-basis:80%"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Testing</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Signals and sequences are checked with your team.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+<!-- wp:group {"style":{"border":{"radius":"20px"},"color":{"background":"#FFFFFF"},"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-background" style="border-radius:20px;background-color:#FFFFFF;padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column {"width":"20%"} -->
+<div class="wp-block-column" style="flex-basis:20%"><!-- wp:heading {"level":3,"fontSize":"xx-large"} -->
+<h3 class="wp-block-heading has-xx-large-font-size">04</h3>
+<!-- /wp:heading --></div>
+<!-- /wp:column -->
+<!-- wp:column {"width":"80%"} -->
+<div class="wp-block-column" style="flex-basis:80%"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Installation</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Work is staged to suit production.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+<!-- wp:group {"style":{"border":{"radius":"20px"},"color":{"background":"#FFFFFF"},"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-background" style="border-radius:20px;background-color:#FFFFFF;padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column {"width":"20%"} -->
+<div class="wp-block-column" style="flex-basis:20%"><!-- wp:heading {"level":3,"fontSize":"xx-large"} -->
+<h3 class="wp-block-heading has-xx-large-font-size">05</h3>
+<!-- /wp:heading --></div>
+<!-- /wp:column -->
+<!-- wp:column {"width":"80%"} -->
+<div class="wp-block-column" style="flex-basis:80%"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Handover</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Documents and guidance stay with your staff.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"80px","right":"32px","bottom":"80px","left":"32px"}},"color":{"text":"#10231C","background":"#FFFFFF"}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull has-text-color has-background" style="color:#10231C;background-color:#FFFFFF;padding-top:80px;padding-right:32px;padding-bottom:80px;padding-left:32px"><!-- wp:heading {"fontSize":"xx-large"} -->
+<h2 class="wp-block-heading has-xx-large-font-size">What you receive</h2>
+<!-- /wp:heading -->
+<!-- wp:table -->
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Stage</th><th>You receive</th><th>Your team provides</th></tr></thead><tbody><tr><td>Review</td><td>Requirements notes</td><td>Site access</td></tr><tr><td>Design</td><td>System layout</td><td>Feedback</td></tr><tr><td>Testing</td><td>Check records</td><td>An operator</td></tr><tr><td>Handover</td><td>Documents</td><td>Staff time</td></tr></tbody></table></figure>
+<!-- /wp:table --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"80px","right":"32px","bottom":"80px","left":"32px"}},"color":{"text":"#10231C","gradient":"linear-gradient(135deg,#D8F26E 0%,#F6F1E7 100%)"}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull has-text-color has-background" style="color:#10231C;background:linear-gradient(135deg,#D8F26E 0%,#F6F1E7 100%);padding-top:80px;padding-right:32px;padding-bottom:80px;padding-left:32px"><!-- wp:heading {"fontSize":"xx-large"} -->
+<h2 class="wp-block-heading has-xx-large-font-size">How we work with you</h2>
+<!-- /wp:heading -->
+<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:group {"style":{"border":{"radius":"20px"},"color":{"text":"#10231C","background":"#FFFFFF"},"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background" style="border-radius:20px;color:#10231C;background-color:#FFFFFF;padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">One point of contact</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Questions and decisions stay in one thread.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:group {"style":{"border":{"radius":"20px"},"color":{"text":"#10231C","background":"#FFFFFF"},"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background" style="border-radius:20px;color:#10231C;background-color:#FFFFFF;padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Plain language</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Technical choices are explained before approval.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:group {"style":{"border":{"radius":"20px"},"color":{"text":"#10231C","background":"#FFFFFF"},"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background" style="border-radius:20px;color:#10231C;background-color:#FFFFFF;padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Staged changes</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Work can be divided into manageable parts.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"80px","right":"32px","bottom":"80px","left":"32px"}},"color":{"text":"#10231C","background":"#FFFFFF"}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull has-text-color has-background" style="color:#10231C;background-color:#FFFFFF;padding-top:80px;padding-right:32px;padding-bottom:80px;padding-left:32px"><!-- wp:heading {"fontSize":"xx-large"} -->
+<h2 class="wp-block-heading has-xx-large-font-size">Service questions</h2>
+<!-- /wp:heading -->
+<!-- wp:group {"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:details -->
+<details class="wp-block-details"><summary>Can existing equipment stay?</summary><!-- wp:paragraph -->
+<p>That depends on its condition and signals. The site review establishes this.</p>
+<!-- /wp:paragraph --></details>
+<!-- /wp:details -->
+<!-- wp:details -->
+<details class="wp-block-details"><summary>Can services be taken separately?</summary><!-- wp:paragraph -->
+<p>Yes. Scope is agreed for each project.</p>
+<!-- /wp:paragraph --></details>
+<!-- /wp:details --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"80px","right":"32px","bottom":"80px","left":"32px"}},"color":{"text":"#FFFFFF","background":"#1E4D3B"}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull has-text-color has-background" style="color:#FFFFFF;background-color:#1E4D3B;padding-top:80px;padding-right:32px;padding-bottom:80px;padding-left:32px"><!-- wp:heading {"fontSize":"xx-large"} -->
+<h2 class="wp-block-heading has-xx-large-font-size">See the whole picture</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Return to the overview of how we help.</p>
+<!-- /wp:paragraph -->
+<!-- wp:buttons {"className":"dx-btn"} -->
+<div class="wp-block-buttons dx-btn"><!-- wp:button {"style":{"border":{"radius":"6px"},"color":{"text":"#10231C","background":"#D8F26E"}}} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background wp-element-button" href="/home/" style="border-radius:6px;color:#10231C;background-color:#D8F26E">Home</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:group -->
